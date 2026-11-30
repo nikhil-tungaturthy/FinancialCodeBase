@@ -19,7 +19,7 @@ meridian-batch = { workspace = true }
 dev = [
   "pytest>=9.0,<10",
   "pytest-cov>=7.0,<8",
-  "httpx>=0.28,<0.29",
+  "httpx>=0.28,<0.30",
   "ruff>=0.17,<0.18",
   "mypy>=2.4,<3",
   "freezegun>=1.5,<2",
